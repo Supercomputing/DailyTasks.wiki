@@ -30,3 +30,11 @@ If you are copying files to Comet, use this path:
 
 #### Reference
 1. manual for `transfer` https://docs.globus.org/cli/reference/transfer/
+
+
+
+#### End points for supercomputers
+* psc#bridges-xsede
+* xsede#BlueWaters
+* xsede#stampede
+* xsede#commet
