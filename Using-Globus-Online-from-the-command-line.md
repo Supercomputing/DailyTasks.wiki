@@ -25,5 +25,6 @@ If you are copying files to Comet, use this path:
 ## How to transfer from the command line?
 
 1. `globusconnect -start -restrict-paths / &`
-2. `ssh stevenw@cli.globusonline.org scp -r xsede#comet:/oasis/scratch-comet/bob/temp_project bob#localpc:/home/bob`
+2. `ssh stevenw@cli.globusonline.org transfer --label "hello" xsede#stampede/home1/0123/bob/folder/ bob#workstation:/home/bob`
+3. `ssh stevenw@cli.globusonline.org status` for checking transfer status
 3. `globusconnect -stop`
