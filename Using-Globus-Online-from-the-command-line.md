@@ -1,5 +1,5 @@
-To setup, follow the tutorial for setting up linux environment for globus: https://docs.globus.org/how-to/globus-
-connect-personal-linux/
+To setup, follow the [tutorial for setting up linux environment for globus](https://docs.globus.org/how-to/globus-
+connect-personal-linux)
 
 To make scratch directories accessible to GlobusOnline, add the following lines to the file `~/.globusonline/lta/config-paths`
 ```
