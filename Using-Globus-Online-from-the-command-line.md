@@ -25,7 +25,7 @@ If you are copying files to Comet, use this path:
 ## How to transfer from the command line?
 
 1. `globusconnect -start -restrict-paths / &`
-2. `ssh bob@cli.globusonline.org transfer --label "hello" xsede#stampede/home1/0123/bob/folder/ bob#workstation:/home/bob`
+2. `ssh bob@cli.globusonline.org transfer --label "hello" xsede#stampede/home1/0123/bob/folder/ bob#workstation/home/bob/ -r`
 3. `ssh bob@cli.globusonline.org status` for checking transfer status
 3. `globusconnect -stop`
 
