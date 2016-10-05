@@ -1,1 +1,2 @@
-1. [make movies using `ffmpeg`](https://github.com/ET-Research/DailyTasks/wiki/How-to-make-movies-using-ffmpeg)
+* [Set up Globus Online from the command line](https://github.com/ET-Research/DailyTasks/wiki/Using-Globus-Online-from-the-command-line)
+* [make movies using `ffmpeg`](https://github.com/ET-Research/DailyTasks/wiki/How-to-make-movies-using-ffmpeg)
