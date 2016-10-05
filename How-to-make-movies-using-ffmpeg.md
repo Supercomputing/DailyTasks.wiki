@@ -18,6 +18,6 @@
     ffmpeg -i try1/hello_000%02d.png -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" -f mp4 -vcodec libx264 -pix_fmt yuv420p out.mp4
     ```
     note: `-vf "scale=trunc(iw/2)*2:trunc(ih/2)*2"` is to make sure the input image size is divisible by 2, 
-    otherwise `ffmpeg` will quit.
+    otherwise `ffmpeg` will quit. (see: http://stackoverflow.com/questions/20847674/ffmpeg-libx264-height-not-divisible-by-2)
 
 Steven(Yuhang) Wang (updated: 10/05/2016)
