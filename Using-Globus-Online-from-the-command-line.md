@@ -37,4 +37,4 @@ If you are copying files to Comet, use this path:
 * psc#bridges-xsede
 * xsede#BlueWaters
 * xsede#stampede
-* xsede#commet
+* xsede#comet
