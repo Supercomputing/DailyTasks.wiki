@@ -1,3 +1,5 @@
+Before you install the endpoint software, please register a Globus ID at https://www.globusid.org/create, which will be used for later login. 
+
 To setup, follow the [tutorial for setting up linux environment for globus](https://docs.globus.org/how-to/globus-connect-personal-linux/#globus-connect-personal-cli)
 
 To make scratch directories accessible to GlobusOnline, add the following lines to the file `~/.globusonline/lta/config-paths`
