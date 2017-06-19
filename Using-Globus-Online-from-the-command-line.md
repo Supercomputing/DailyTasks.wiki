@@ -4,8 +4,8 @@ To setup, follow the [tutorial for setting up linux environment for globus](http
 
 To make scratch directories accessible to GlobusOnline, add the following lines to the file `~/.globusonline/lta/config-paths`
 ```
-/Scr/bob,0,1\\
-/Scr/scr-test-bob,0,1\\
+/Scr/bob,0,1
+/Scr/scr-test-bob,0,1
 ```
 where `1` means read/write permitted
 
